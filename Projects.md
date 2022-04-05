@@ -1,0 +1,1 @@
+The projects tab is used to keep track of all the different things
